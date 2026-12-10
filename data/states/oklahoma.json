@@ -7,7 +7,8 @@
   "source": {
     "url": "https://oklahoma.gov/omes/divisions/human-capital-management/employee-benefits/leave-holidays/holidays.html",
     "title": "Official State Holidays 2027 (OMES; Governor's Executive Order 2026-26 under 25 O.S. 82.1); 2026 per Executive Order 2025-14",
-    "year": 2027
+    "year": 2027,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

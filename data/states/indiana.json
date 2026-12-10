@@ -7,7 +7,8 @@
   "source": {
     "url": "https://secure.in.gov/spd/benefits/files/2027%20Holidays%20Memorandum.pdf",
     "title": "Indiana Office of the Governor memorandum 'List of the 2027 state holidays' (via State Personnel Department state holidays page and Holidays Policy, eff. Aug 14, 2023)",
-    "year": 2027
+    "year": 2027,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

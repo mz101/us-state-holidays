@@ -7,7 +7,8 @@
   "source": {
     "url": "https://dhr.delaware.gov/holidays/2027.shtml",
     "title": "Delaware Department of Human Resources '2027 State Holidays' and '2026 State Holidays' (1 Del. C. ch. 501, 501(a))",
-    "year": 2027
+    "year": 2027,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

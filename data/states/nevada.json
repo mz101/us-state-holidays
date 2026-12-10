@@ -7,7 +7,8 @@
   "source": {
     "url": "https://www.leg.state.nv.us/nrs/nrs-236.html",
     "title": "NRS 236.015 Legal holidays (as amended by AB 140, 2023); State of Nevada 'State Holidays' schedule and FY2026 payroll holiday schedule (hr.nv.gov)",
-    "year": 2026
+    "year": 2026,
+    "checked": "2026-10-14"
   },
   "confidence": "medium",
   "verified": true,

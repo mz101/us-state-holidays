@@ -1,0 +1,423 @@
+{
+  "state": "Washington, D.C.",
+  "abbr": "DC",
+  "slug": "district-of-columbia",
+  "page": "https://the-calendar.net/holidays/by-state/district-of-columbia/",
+  "feed": "https://the-calendar.net/downloads/states/district-of-columbia-holidays.ics",
+  "source": {
+    "url": "https://edpm.dc.gov/issuances/legal-public-holidays/",
+    "title": "DCHR E-DPM Issuance I-2026-17, Legal Public Holidays 2027 (effective Dec. 8, 2026); D.C. Code § 1-612.02 and § 28-2701; DCHR 2026 Holiday Schedule",
+    "year": 2027,
+    "checked": "2026-12-10"
+  },
+  "confidence": "high",
+  "verified": true,
+  "weekendRule": "Sat->Fri, Sun->Mon",
+  "weekendShift": {
+    "federal": {
+      "sat": "fri",
+      "sun": "mon"
+    }
+  },
+  "additionalSources": [
+    {
+      "title": "D.C. Code § 1-612.02 (legal public holidays, weekend rule)",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/1-612.02"
+    },
+    {
+      "title": "DCHR: Holiday Schedules (2026)",
+      "url": "https://dchr.dc.gov/page/holiday-schedules"
+    },
+    {
+      "title": "E-DPM I-2026-19: District Government Closure, Friday, November 27, 2026",
+      "url": "https://edpm.dc.gov/issuances/district-government-closure-friday-november-27-2026/"
+    }
+  ],
+  "renamedFederalHolidays": [
+    {
+      "name": "Indigenous Peoples' Day",
+      "federal": "Columbus Day"
+    }
+  ],
+  "excludedConfederateHolidays": [],
+  "years": {
+    "2026": {
+      "paidHolidays": 12,
+      "federal": [
+        {
+          "date": "2026-01-01",
+          "federalObserved": "2026-01-01",
+          "name": "New Year's Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2026-01-01",
+          "closureNote": null
+        },
+        {
+          "date": "2026-01-19",
+          "federalObserved": "2026-01-19",
+          "name": "Martin Luther King Jr. Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2026-01-19",
+          "closureNote": null
+        },
+        {
+          "date": "2026-02-16",
+          "federalObserved": "2026-02-16",
+          "name": "Presidents’ Day (Washington's Birthday)",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2026-02-16",
+          "closureNote": null
+        },
+        {
+          "date": "2026-05-25",
+          "federalObserved": "2026-05-25",
+          "name": "Memorial Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2026-05-25",
+          "closureNote": null
+        },
+        {
+          "date": "2026-06-19",
+          "federalObserved": "2026-06-19",
+          "name": "Juneteenth National Independence Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2026-06-19",
+          "closureNote": null
+        },
+        {
+          "date": "2026-07-04",
+          "federalObserved": "2026-07-03",
+          "name": "Independence Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2026-07-03",
+          "closureNote": null
+        },
+        {
+          "date": "2026-09-07",
+          "federalObserved": "2026-09-07",
+          "name": "Labor Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2026-09-07",
+          "closureNote": null
+        },
+        {
+          "date": "2026-10-12",
+          "federalObserved": "2026-10-12",
+          "name": "Columbus Day / Indigenous Peoples’ Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2026-10-12",
+          "closureNote": null
+        },
+        {
+          "date": "2026-11-11",
+          "federalObserved": "2026-11-11",
+          "name": "Veterans Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2026-11-11",
+          "closureNote": null
+        },
+        {
+          "date": "2026-11-26",
+          "federalObserved": "2026-11-26",
+          "name": "Thanksgiving Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2026-11-26",
+          "closureNote": null
+        },
+        {
+          "date": "2026-12-25",
+          "federalObserved": "2026-12-25",
+          "name": "Christmas Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2026-12-25",
+          "closureNote": null
+        }
+      ],
+      "stateHolidays": [
+        {
+          "date": "2026-04-16",
+          "weekday": "Thursday",
+          "name": "District of Columbia Emancipation Day",
+          "rule": "fixed:04-16",
+          "stateOfficesCloseOn": "2026-04-16",
+          "closureNote": null,
+          "note": "Legal public holiday under D.C. Code § 1-612.02(a)(11): Thu Apr 16, 2026; Fri Apr 16, 2027; Sun Apr 16, 2028, so offices close Mon Apr 17, 2028."
+        }
+      ],
+      "floatingDays": 0,
+      "partialOrLocal": [
+        {
+          "date": "2026-11-27",
+          "name": "Day after Thanksgiving (Mayor's closure)",
+          "kind": "optional",
+          "note": "Not a legal public holiday. The Mayor closed District offices by administrative order on Nov 29, 2024, Nov 28, 2025 and Nov 27, 2026 (E-DPM I-2024-6, I-2025-13, I-2026-19). It is decided each year; nothing is issued for 2027."
+        },
+        {
+          "date": "2026-12-24",
+          "name": "Christmas Eve early dismissal",
+          "kind": "half-day",
+          "note": "Not a legal public holiday. In 2025 the Mayor released staff at 2 p.m. on Dec 24. No 2026 or 2027 issuance found."
+        },
+        {
+          "date": null,
+          "name": "Inauguration Day",
+          "kind": "optional",
+          "note": "D.C. Code § 1-612.02(c): holiday only for employees scheduled to work that day. Next: Sat Jan 20, 2029; a Saturday is not moved to Friday (6-B DCMR § 1220.3)."
+        }
+      ],
+      "electionDay": null
+    },
+    "2027": {
+      "paidHolidays": 12,
+      "federal": [
+        {
+          "date": "2027-01-01",
+          "federalObserved": "2027-01-01",
+          "name": "New Year's Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2027-01-01",
+          "closureNote": null
+        },
+        {
+          "date": "2027-01-18",
+          "federalObserved": "2027-01-18",
+          "name": "Martin Luther King Jr. Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2027-01-18",
+          "closureNote": null
+        },
+        {
+          "date": "2027-02-15",
+          "federalObserved": "2027-02-15",
+          "name": "Presidents’ Day (Washington's Birthday)",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2027-02-15",
+          "closureNote": null
+        },
+        {
+          "date": "2027-05-31",
+          "federalObserved": "2027-05-31",
+          "name": "Memorial Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2027-05-31",
+          "closureNote": null
+        },
+        {
+          "date": "2027-06-19",
+          "federalObserved": "2027-06-18",
+          "name": "Juneteenth National Independence Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2027-06-18",
+          "closureNote": null
+        },
+        {
+          "date": "2027-07-04",
+          "federalObserved": "2027-07-05",
+          "name": "Independence Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2027-07-05",
+          "closureNote": null
+        },
+        {
+          "date": "2027-09-06",
+          "federalObserved": "2027-09-06",
+          "name": "Labor Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2027-09-06",
+          "closureNote": null
+        },
+        {
+          "date": "2027-10-11",
+          "federalObserved": "2027-10-11",
+          "name": "Columbus Day / Indigenous Peoples’ Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2027-10-11",
+          "closureNote": null
+        },
+        {
+          "date": "2027-11-11",
+          "federalObserved": "2027-11-11",
+          "name": "Veterans Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2027-11-11",
+          "closureNote": null
+        },
+        {
+          "date": "2027-11-25",
+          "federalObserved": "2027-11-25",
+          "name": "Thanksgiving Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2027-11-25",
+          "closureNote": null
+        },
+        {
+          "date": "2027-12-25",
+          "federalObserved": "2027-12-24",
+          "name": "Christmas Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2027-12-24",
+          "closureNote": null
+        }
+      ],
+      "stateHolidays": [
+        {
+          "date": "2027-04-16",
+          "weekday": "Friday",
+          "name": "District of Columbia Emancipation Day",
+          "rule": "fixed:04-16",
+          "stateOfficesCloseOn": "2027-04-16",
+          "closureNote": null,
+          "note": "Legal public holiday under D.C. Code § 1-612.02(a)(11): Thu Apr 16, 2026; Fri Apr 16, 2027; Sun Apr 16, 2028, so offices close Mon Apr 17, 2028."
+        }
+      ],
+      "floatingDays": 0,
+      "partialOrLocal": [
+        {
+          "date": "2027-11-26",
+          "name": "Day after Thanksgiving (Mayor's closure)",
+          "kind": "optional",
+          "note": "Not a legal public holiday. The Mayor closed District offices by administrative order on Nov 29, 2024, Nov 28, 2025 and Nov 27, 2026 (E-DPM I-2024-6, I-2025-13, I-2026-19). It is decided each year; nothing is issued for 2027."
+        },
+        {
+          "date": "2027-12-24",
+          "name": "Christmas Eve early dismissal",
+          "kind": "half-day",
+          "note": "Not a legal public holiday. In 2025 the Mayor released staff at 2 p.m. on Dec 24. No 2026 or 2027 issuance found."
+        },
+        {
+          "date": null,
+          "name": "Inauguration Day",
+          "kind": "optional",
+          "note": "D.C. Code § 1-612.02(c): holiday only for employees scheduled to work that day. Next: Sat Jan 20, 2029; a Saturday is not moved to Friday (6-B DCMR § 1220.3)."
+        }
+      ],
+      "electionDay": null
+    },
+    "2028": {
+      "paidHolidays": 12,
+      "federal": [
+        {
+          "date": "2028-01-01",
+          "federalObserved": "2027-12-31",
+          "name": "New Year's Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2027-12-31",
+          "closureNote": null
+        },
+        {
+          "date": "2028-01-17",
+          "federalObserved": "2028-01-17",
+          "name": "Martin Luther King Jr. Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2028-01-17",
+          "closureNote": null
+        },
+        {
+          "date": "2028-02-21",
+          "federalObserved": "2028-02-21",
+          "name": "Presidents’ Day (Washington's Birthday)",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2028-02-21",
+          "closureNote": null
+        },
+        {
+          "date": "2028-05-29",
+          "federalObserved": "2028-05-29",
+          "name": "Memorial Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2028-05-29",
+          "closureNote": null
+        },
+        {
+          "date": "2028-06-19",
+          "federalObserved": "2028-06-19",
+          "name": "Juneteenth National Independence Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2028-06-19",
+          "closureNote": null
+        },
+        {
+          "date": "2028-07-04",
+          "federalObserved": "2028-07-04",
+          "name": "Independence Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2028-07-04",
+          "closureNote": null
+        },
+        {
+          "date": "2028-09-04",
+          "federalObserved": "2028-09-04",
+          "name": "Labor Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2028-09-04",
+          "closureNote": null
+        },
+        {
+          "date": "2028-10-09",
+          "federalObserved": "2028-10-09",
+          "name": "Columbus Day / Indigenous Peoples’ Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2028-10-09",
+          "closureNote": null
+        },
+        {
+          "date": "2028-11-11",
+          "federalObserved": "2028-11-10",
+          "name": "Veterans Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2028-11-10",
+          "closureNote": null
+        },
+        {
+          "date": "2028-11-23",
+          "federalObserved": "2028-11-23",
+          "name": "Thanksgiving Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2028-11-23",
+          "closureNote": null
+        },
+        {
+          "date": "2028-12-25",
+          "federalObserved": "2028-12-25",
+          "name": "Christmas Day",
+          "stateOfficesClosed": true,
+          "stateOfficesCloseOn": "2028-12-25",
+          "closureNote": null
+        }
+      ],
+      "stateHolidays": [
+        {
+          "date": "2028-04-16",
+          "weekday": "Sunday",
+          "name": "District of Columbia Emancipation Day",
+          "rule": "fixed:04-16",
+          "stateOfficesCloseOn": "2028-04-17",
+          "closureNote": null,
+          "note": "Legal public holiday under D.C. Code § 1-612.02(a)(11): Thu Apr 16, 2026; Fri Apr 16, 2027; Sun Apr 16, 2028, so offices close Mon Apr 17, 2028."
+        }
+      ],
+      "floatingDays": 0,
+      "partialOrLocal": [
+        {
+          "date": "2028-11-24",
+          "name": "Day after Thanksgiving (Mayor's closure)",
+          "kind": "optional",
+          "note": "Not a legal public holiday. The Mayor closed District offices by administrative order on Nov 29, 2024, Nov 28, 2025 and Nov 27, 2026 (E-DPM I-2024-6, I-2025-13, I-2026-19). It is decided each year; nothing is issued for 2027."
+        },
+        {
+          "date": "2028-12-24",
+          "name": "Christmas Eve early dismissal",
+          "kind": "half-day",
+          "note": "Not a legal public holiday. In 2025 the Mayor released staff at 2 p.m. on Dec 24. No 2026 or 2027 issuance found."
+        },
+        {
+          "date": null,
+          "name": "Inauguration Day",
+          "kind": "optional",
+          "note": "D.C. Code § 1-612.02(c): holiday only for employees scheduled to work that day. Next: Sat Jan 20, 2029; a Saturday is not moved to Friday (6-B DCMR § 1220.3)."
+        }
+      ],
+      "electionDay": null
+    }
+  }
+}

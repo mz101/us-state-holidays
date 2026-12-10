@@ -7,7 +7,8 @@
   "source": {
     "url": "https://doa.alaska.gov/dof/payroll/resource/calendar2027.pdf",
     "title": "2027 State Calendar - State Holidays (Alaska Division of Finance, revised 09/29/2025); cross-checked with 2026 Holiday Schedule (doa.alaska.gov/dof/payroll/resource/hldy2026.pdf, by bargaining unit) and AS 44.12.010",
-    "year": 2027
+    "year": 2027,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

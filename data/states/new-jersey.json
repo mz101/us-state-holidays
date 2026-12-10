@@ -7,7 +7,8 @@
   "source": {
     "url": "https://www.nj.gov/nj/about/facts/holidays.shtml",
     "title": "State Holidays - NJ.gov (holidays observed by State agencies in 2026; also 2025); NJ Dept. of Health HR benefits sheet '13 paid holidays' (updated 7/9/2024)",
-    "year": 2026
+    "year": 2026,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

@@ -7,7 +7,8 @@
   "source": {
     "url": "https://www.employeeportal.nh.gov/compensation-savings/state-holiday-schedule",
     "title": "State Holiday Schedule - NH Employee Portal (NH Division of Personnel / DAS); links printable calendars for 2026 and 2027",
-    "year": 2027
+    "year": 2027,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

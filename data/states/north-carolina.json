@@ -7,7 +7,8 @@
   "source": {
     "url": "https://oshr.nc.gov/documents/2027-holiday-schedule/open",
     "title": "2027 Holiday Schedule (NC Office of State Human Resources); also https://oshr.nc.gov/state-employee-resources/benefits/leave/holidays",
-    "year": 2027
+    "year": 2027,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

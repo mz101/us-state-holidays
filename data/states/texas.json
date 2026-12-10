@@ -7,7 +7,8 @@
   "source": {
     "url": "https://hr.sao.texas.gov/Documents/Holidays/Holidays2027.pdf",
     "title": "State Holiday Schedule for Fiscal Year 2027 (Texas State Auditor's Office); also Comptroller 'State of Texas Holiday Schedule, Fiscal Year 2027' https://comptroller.texas.gov/about/holidays.php; Tex. Gov't Code ch. 662",
-    "year": 2027
+    "year": 2027,
+    "checked": "2026-12-10"
   },
   "confidence": "high",
   "verified": true,
@@ -25,6 +26,10 @@
     {
       "title": "Texas Government Code ch. 662 (holidays not moved when on a weekend)",
       "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.662.htm"
+    },
+    {
+      "title": "Texas Comptroller: optional March 31 holiday removed from state calendars (March 20, 2026)",
+      "url": "https://fmx.cpa.texas.gov/fmx/whatsnew/payrollpersonnel/index.php"
     }
   ],
   "renamedFederalHolidays": [],
@@ -189,10 +194,10 @@
           "note": "Optional holiday (Gov't Code 662.003(c)): an employee may observe it in lieu of a skeleton-crew state holiday (Mar 26, 2027)."
         },
         {
-          "date": "2026-03-31",
+          "date": null,
           "name": "Cesar Chavez Day",
           "kind": "optional",
-          "note": "Optional holiday (Gov't Code 662.013), listed on the FY2026/FY2027 Auditor schedules (Wed Mar 31, 2027); same in-lieu-of-skeleton-crew-day mechanism."
+          "note": "Optional holiday in Gov't Code 662.013, but removed from state holiday calendars and the payroll system in March 2026 on the Governor's directive. Not on the Comptroller's FY2027 schedule."
         },
         {
           "date": null,
@@ -363,10 +368,10 @@
           "note": "Optional holiday (Gov't Code 662.003(c)): an employee may observe it in lieu of a skeleton-crew state holiday (Mar 26, 2027)."
         },
         {
-          "date": "2027-03-31",
+          "date": null,
           "name": "Cesar Chavez Day",
           "kind": "optional",
-          "note": "Optional holiday (Gov't Code 662.013), listed on the FY2026/FY2027 Auditor schedules (Wed Mar 31, 2027); same in-lieu-of-skeleton-crew-day mechanism."
+          "note": "Optional holiday in Gov't Code 662.013, but removed from state holiday calendars and the payroll system in March 2026 on the Governor's directive. Not on the Comptroller's FY2027 schedule."
         },
         {
           "date": null,
@@ -537,10 +542,10 @@
           "note": "Optional holiday (Gov't Code 662.003(c)): an employee may observe it in lieu of a skeleton-crew state holiday (Mar 26, 2027)."
         },
         {
-          "date": "2028-03-31",
+          "date": null,
           "name": "Cesar Chavez Day",
           "kind": "optional",
-          "note": "Optional holiday (Gov't Code 662.013), listed on the FY2026/FY2027 Auditor schedules (Wed Mar 31, 2027); same in-lieu-of-skeleton-crew-day mechanism."
+          "note": "Optional holiday in Gov't Code 662.013, but removed from state holiday calendars and the payroll system in March 2026 on the Governor's directive. Not on the Comptroller's FY2027 schedule."
         },
         {
           "date": null,

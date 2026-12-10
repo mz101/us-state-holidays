@@ -7,7 +7,8 @@
   "source": {
     "url": "https://dbm.maryland.gov/employees/Pages/StateHolidays2026.aspx",
     "title": "Maryland Dept. of Budget and Management - State Holidays for the Year 2026; Maryland Manual 'State Employee Holidays' (msa.maryland.gov); Md. Code, State Personnel and Pensions 9-201",
-    "year": 2026
+    "year": 2026,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

@@ -7,7 +7,8 @@
   "source": {
     "url": "https://cms.illinois.gov/personnel/employeeresources/stateholidays.html",
     "title": "Illinois Dept. of Central Management Services - State Holidays / memorandum 'State Holiday Calendar for 2026 and 2027' (Nov 18, 2025); 80 Ill. Adm. Code 303.190",
-    "year": 2027
+    "year": 2027,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

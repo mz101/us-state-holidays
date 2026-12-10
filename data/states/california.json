@@ -7,7 +7,8 @@
   "source": {
     "url": "https://www.calhr.ca.gov/about-calhr/divisions-programs/personnel-management/leave-benefits/state-holidays/",
     "title": "CalHR 'State Holidays' (2026 Holiday Dates; references Gov. Code 19853, 19853.2, 19854)",
-    "year": 2026
+    "year": 2026,
+    "checked": "2026-12-10"
   },
   "confidence": "high",
   "verified": true,
@@ -24,7 +25,20 @@
     },
     "satNote": "no office closure; employees receive holiday credit instead (Gov. Code 19853)"
   },
-  "additionalSources": [],
+  "additionalSources": [
+    {
+      "title": "California Courts: Court Holidays 2026 and 2027 (Farmworkers Day, formerly Cesar Chavez Day)",
+      "url": "https://courts.ca.gov/about/court-holidays"
+    },
+    {
+      "title": "California Community Colleges: 2026 Chaptered Legislation and Guidance Report (SB 1394: April 10)",
+      "url": "https://www.cccco.edu/wp-content/uploads/2026/10/2026-chaptered-legislation-and-guidance-report-1.3-1-a11y.pdf"
+    },
+    {
+      "title": "California Secretary of State: 2026 State Holidays",
+      "url": "https://www.sos.ca.gov/state-holidays"
+    }
+  ],
   "renamedFederalHolidays": [],
   "excludedConfederateHolidays": [],
   "years": {
@@ -124,11 +138,11 @@
         {
           "date": "2026-03-31",
           "weekday": "Tuesday",
-          "name": "Cesar Chavez Day",
-          "rule": "fixed:03-31",
+          "name": "Farmworkers Day",
+          "rule": "fixed:04-10",
           "stateOfficesCloseOn": "2026-03-31",
           "closureNote": null,
-          "note": "On CalHR 2026 list (Tue Mar 31, 2026)."
+          "note": "April 10 from 2027 (SB 1394, Ch. 708, Stats. 2026); March 31 until 2026. Named Cesar Chavez Day until AB 2156 took effect on March 26, 2026. No CalHR list for 2027 yet."
         },
         {
           "date": "2026-11-27",
@@ -275,13 +289,13 @@
       ],
       "stateHolidays": [
         {
-          "date": "2027-03-31",
-          "weekday": "Wednesday",
-          "name": "Cesar Chavez Day",
-          "rule": "fixed:03-31",
-          "stateOfficesCloseOn": "2027-03-31",
-          "closureNote": null,
-          "note": "On CalHR 2026 list (Tue Mar 31, 2026)."
+          "date": "2027-04-10",
+          "weekday": "Saturday",
+          "name": "Farmworkers Day",
+          "rule": "fixed:04-10",
+          "stateOfficesCloseOn": null,
+          "closureNote": "Falls on a Saturday: no office closure; employees receive holiday credit instead (Gov. Code 19853).",
+          "note": "April 10 from 2027 (SB 1394, Ch. 708, Stats. 2026); March 31 until 2026. Named Cesar Chavez Day until AB 2156 took effect on March 26, 2026. No CalHR list for 2027 yet."
         },
         {
           "date": "2027-11-26",
@@ -428,13 +442,13 @@
       ],
       "stateHolidays": [
         {
-          "date": "2028-03-31",
-          "weekday": "Friday",
-          "name": "Cesar Chavez Day",
-          "rule": "fixed:03-31",
-          "stateOfficesCloseOn": "2028-03-31",
+          "date": "2028-04-10",
+          "weekday": "Monday",
+          "name": "Farmworkers Day",
+          "rule": "fixed:04-10",
+          "stateOfficesCloseOn": "2028-04-10",
           "closureNote": null,
-          "note": "On CalHR 2026 list (Tue Mar 31, 2026)."
+          "note": "April 10 from 2027 (SB 1394, Ch. 708, Stats. 2026); March 31 until 2026. Named Cesar Chavez Day until AB 2156 took effect on March 26, 2026. No CalHR list for 2027 yet."
         },
         {
           "date": "2028-11-24",

@@ -7,7 +7,8 @@
   "source": {
     "url": "https://portal.ct.gov/das/-/media/das/statewide-hr/a---z-listing-task-pdfs/holidays---state-employee-observance-of-holidays---2027.pdf?rev=ee236f575c454ee1859e71e2d20b3423",
     "title": "Connecticut DAS 'Observance of 2027 Connecticut State Holidays' (C.G.S. 1-4); also DAS 2026 holiday list (portal.ct.gov/das/services-for-state-employees/holidays)",
-    "year": 2027
+    "year": 2027,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

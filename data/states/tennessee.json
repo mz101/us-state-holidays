@@ -7,7 +7,8 @@
   "source": {
     "url": "https://www.tn.gov/about-tn/state-holidays.html",
     "title": "State Holidays - About Tennessee (TN.gov) [2026 closure list]; HR Support 'What are TN State Government holidays?'; State of Tennessee Attendance & Leave Manual ch. 7 (https://www.tn.gov/content/dam/tn/hr/documents/ALManual.pdf)",
-    "year": 2026
+    "year": 2026,
+    "checked": "2026-10-14"
   },
   "confidence": "medium",
   "verified": true,

@@ -7,7 +7,8 @@
   "source": {
     "url": "https://das.iowa.gov/state-employees/state-accounting/centralized-payroll/state-holidays",
     "title": "Iowa DAS Centralized Payroll - State Holidays 2026 (posted 12/29/25) and Iowa Code 2026 section 1C.2 'Paid holidays'",
-    "year": 2026
+    "year": 2026,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

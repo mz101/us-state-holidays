@@ -7,7 +7,8 @@
   "source": {
     "url": "https://nebraskajudicial.gov/holidays",
     "title": "A. Holidays - Nebraska Judicial Branch personnel rules (follows Neb. Rev. Stat. 25-2221); cross-checked with Nebraska Accountability and Disclosure Commission / Dept. of Transportation office-closure schedules and University of Nebraska holiday list",
-    "year": 2026
+    "year": 2027,
+    "checked": "2026-12-10"
   },
   "confidence": "medium",
   "verified": true,
@@ -18,7 +19,12 @@
       "sun": "mon"
     }
   },
-  "additionalSources": [],
+  "additionalSources": [
+    {
+      "title": "Nebraska DMV: office closings 2027 (Nebraska State Office Building)",
+      "url": "https://dmv.nebraska.gov/locations/closings"
+    }
+  ],
   "renamedFederalHolidays": [
     {
       "name": "Indigenous Peoples' Day and Columbus Day",

@@ -7,7 +7,8 @@
   "source": {
     "url": "https://hr.az.gov/2027-holiday-calendar",
     "title": "ADOA Human Resources '2027 Holiday Calendar' and '2026 Holiday Calendar' (hr.az.gov); Ariz. Admin. Code R2-5A-B601 (Holidays); A.R.S. 1-301",
-    "year": 2027
+    "year": 2027,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

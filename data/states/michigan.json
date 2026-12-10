@@ -7,7 +7,8 @@
   "source": {
     "url": "https://www.michigan.gov/som/government/state-holidays",
     "title": "State Holidays - State of Michigan (per Civil Service Commission Regulation 5.08)",
-    "year": 2026
+    "year": 2026,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

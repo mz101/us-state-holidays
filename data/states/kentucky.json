@@ -7,7 +7,8 @@
   "source": {
     "url": "https://extranet.personnel.ky.gov/Pages/Leave.aspx",
     "title": "Kentucky Personnel Cabinet - Holidays and Leave: State Holidays (2026 list); KRS 18A.190, KRS 2.190; Personnel Memo 24-20",
-    "year": 2026
+    "year": 2026,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

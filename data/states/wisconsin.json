@@ -7,7 +7,8 @@
   "source": {
     "url": "https://dpm.wi.gov/Pages/Employees/BnLeave.aspx",
     "title": "Leave Benefits and State Holidays (Wisconsin Division of Personnel Management; https://dpm.wi.gov/Pages/How_Do_I/seeStateHolidays.aspx); Wisconsin Human Resources Handbook ch. 716 (https://dpm.wi.gov/Hand%20Book%20Chapters/WHRH_Ch_716.pdf); Wis. Stat. 230.35(4)",
-    "year": 2026
+    "year": 2026,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

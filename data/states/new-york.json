@@ -7,7 +7,8 @@
   "source": {
     "url": "https://www.cs.ny.gov/attendance_leave/2027_legal_holidays.cfm",
     "title": "2027 Calendar of Legal Holidays for State Employees in the Classified Service of the Executive Branch (NYS Department of Civil Service); with Attendance and Leave Manual Advisory Memorandum 2026-04",
-    "year": 2027
+    "year": 2027,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

@@ -7,7 +7,8 @@
   "source": {
     "url": "https://team.georgia.gov/all-articles/state-georgia-holiday-schedule",
     "title": "Team Georgia 'State of Georgia Holiday Schedule' (2026 and 2027, per Gov. Kemp's annual holiday memo); georgia.gov 'Georgia State Holidays 2026'; DOAS state holiday events",
-    "year": 2027
+    "year": 2027,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

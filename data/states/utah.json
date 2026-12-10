@@ -7,7 +7,8 @@
   "source": {
     "url": "https://le.utah.gov/xcode/Title63G/Chapter1/C63G-1-S301_2026050620270101.pdf",
     "title": "Utah Code 63G-1-301 Legal holidays - Personal preference day (version effective 1/1/2027); State of Utah 2026 Schedule of Pay Periods and Holidays (https://finance.utah.gov/wp-content/uploads/2026PP.pdf)",
-    "year": 2027
+    "year": 2027,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,

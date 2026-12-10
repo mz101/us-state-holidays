@@ -7,7 +7,8 @@
   "source": {
     "url": "https://tax.colorado.gov/holidays",
     "title": "Colorado Dept. of Revenue 'Colorado State Holidays' (2026 State Holiday Schedule) + C.R.S. 24-11-101 (Legal holidays) + C.R.S. 24-11-112; DHR 'Calendar Year 2026 State of Colorado Holiday Schedule'",
-    "year": 2026
+    "year": 2026,
+    "checked": "2026-12-10"
   },
   "confidence": "high",
   "verified": true,
@@ -18,7 +19,12 @@
       "sun": "mon"
     }
   },
-  "additionalSources": [],
+  "additionalSources": [
+    {
+      "title": "HB26-1339, Change Cesar Chavez Day to Farm Workers Day",
+      "url": "https://leg.colorado.gov/bills/hb26-1339"
+    }
+  ],
   "renamedFederalHolidays": [
     {
       "name": "Washington-Lincoln Day",
@@ -134,9 +140,9 @@
       "partialOrLocal": [
         {
           "date": "2026-03-31",
-          "name": "Cesar Chavez Day (in lieu of another holiday)",
+          "name": "Farm Workers Day (in lieu of another holiday)",
           "kind": "optional",
-          "note": "C.R.S. 24-11-112(2): head of a state agency MAY allow a day off with pay on Mar 31 in lieu of another weekday legal holiday in the same fiscal year (agency must stay open at minimum level). Swap, not an extra day."
+          "note": "C.R.S. 24-11-112 as amended by HB26-1339: an agency head may allow the day off with pay on March 31 in lieu of another legal holiday in the same fiscal year; the agency stays open. The name applies to 2026 and 2027; later years need a new law. Until 2025: Cesar Chavez Day."
         },
         {
           "date": null,
@@ -266,9 +272,9 @@
       "partialOrLocal": [
         {
           "date": "2027-03-31",
-          "name": "Cesar Chavez Day (in lieu of another holiday)",
+          "name": "Farm Workers Day (in lieu of another holiday)",
           "kind": "optional",
-          "note": "C.R.S. 24-11-112(2): head of a state agency MAY allow a day off with pay on Mar 31 in lieu of another weekday legal holiday in the same fiscal year (agency must stay open at minimum level). Swap, not an extra day."
+          "note": "C.R.S. 24-11-112 as amended by HB26-1339: an agency head may allow the day off with pay on March 31 in lieu of another legal holiday in the same fiscal year; the agency stays open. The name applies to 2026 and 2027; later years need a new law. Until 2025: Cesar Chavez Day."
         },
         {
           "date": null,
@@ -396,12 +402,6 @@
       ],
       "floatingDays": 0,
       "partialOrLocal": [
-        {
-          "date": "2028-03-31",
-          "name": "Cesar Chavez Day (in lieu of another holiday)",
-          "kind": "optional",
-          "note": "C.R.S. 24-11-112(2): head of a state agency MAY allow a day off with pay on Mar 31 in lieu of another weekday legal holiday in the same fiscal year (agency must stay open at minimum level). Swap, not an extra day."
-        },
         {
           "date": null,
           "name": "Governor-declared one-time administrative leave days",

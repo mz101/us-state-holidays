@@ -7,7 +7,8 @@
   "source": {
     "url": "https://personnel.wv.gov/employee-resources/paid-leave-information-and-forms",
     "title": "Holidays - Paid Leave Information and Forms (WV Division of Personnel); W. Va. Code 2-2-1 (https://code.wvlegislature.gov/2-2-1/)",
-    "year": 2026
+    "year": 2026,
+    "checked": "2026-10-14"
   },
   "confidence": "high",
   "verified": true,
@@ -63,7 +64,7 @@
           "name": "Juneteenth National Independence Day",
           "stateOfficesClosed": false,
           "stateOfficesCloseOn": null,
-          "closureNote": null
+          "closureNote": "Not observed under this name, but offices are closed that day for West Virginia Day."
         },
         {
           "date": "2026-07-04",

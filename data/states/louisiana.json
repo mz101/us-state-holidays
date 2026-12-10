@@ -7,7 +7,8 @@
   "source": {
     "url": "https://civilservice.louisiana.gov/files/HRHandbook/JobAid/11-Understanding%20State%20Holidays.pdf",
     "title": "Louisiana State Civil Service - Job Aid 'Understanding State Holidays' (La. R.S. 1:55) with General Circulars 2025-051, 2025-053, 2026-010, 2026-023 and Governor's proclamations 71 and 74 JML 2025, 06 and 07 JML 2026",
-    "year": 2026
+    "year": 2026,
+    "checked": "2026-12-10"
   },
   "confidence": "medium",
   "verified": true,
@@ -18,12 +19,21 @@
       "sun": "mon"
     }
   },
-  "additionalSources": [],
+  "additionalSources": [
+    {
+      "title": "General Circular 2026-054: Upcoming Legal and Proclaimed Holidays (October 28, 2026)",
+      "url": "https://www.civilservice.louisiana.gov/files/general_circulars/2026/GC2026-054.pdf"
+    },
+    {
+      "title": "La. R.S. 1:55 (days of public rest, legal holidays)",
+      "url": "https://www.legis.la.gov/legis/Law.aspx?d=74097"
+    }
+  ],
   "renamedFederalHolidays": [],
   "excludedConfederateHolidays": [],
   "years": {
     "2026": {
-      "paidHolidays": 13,
+      "paidHolidays": 17,
       "federal": [
         {
           "date": "2026-01-01",
@@ -47,7 +57,7 @@
           "name": "Presidents’ Day (Washington's Birthday)",
           "stateOfficesClosed": false,
           "stateOfficesCloseOn": null,
-          "closureNote": null
+          "closureNote": "Not observed under this name, but offices are closed that day for Lundi Gras."
         },
         {
           "date": "2026-05-25",
@@ -116,6 +126,24 @@
       ],
       "stateHolidays": [
         {
+          "date": "2026-01-02",
+          "weekday": "Friday",
+          "name": "New Year's holiday (extra day)",
+          "rule": "other:proclaimed by the Governor for single years",
+          "stateOfficesCloseOn": "2026-01-02",
+          "closureNote": null,
+          "note": "Proclaimed holiday (74 JML 2025)."
+        },
+        {
+          "date": "2026-02-16",
+          "weekday": "Monday",
+          "name": "Lundi Gras",
+          "rule": "other:proclaimed by the Governor for single years",
+          "stateOfficesCloseOn": "2026-02-16",
+          "closureNote": null,
+          "note": "Proclaimed holiday (02 JML 2026, General Circular 2026-010)."
+        },
+        {
           "date": "2026-02-17",
           "weekday": "Tuesday",
           "name": "Mardi Gras",
@@ -149,29 +177,29 @@
           "rule": "dayAfterThanksgiving",
           "stateOfficesCloseOn": "2026-11-27",
           "closureNote": null,
-          "note": "Proclaimed by the Governor under R.S. 1:55(B)(3); Civil Service says it is usually proclaimed (confirmed for Nov 29, 2024 and Nov 28, 2025). 2026 and 2027 proclamations not yet issued."
+          "note": "Proclaimed by the Governor under R.S. 1:55(B)(3); Nov 27, 2026 by 43 JML 2026. No 2027 proclamation yet."
+        },
+        {
+          "date": "2026-12-24",
+          "weekday": "Thursday",
+          "name": "Christmas Eve",
+          "rule": "other:proclaimed by the Governor for single years",
+          "stateOfficesCloseOn": "2026-12-24",
+          "closureNote": null,
+          "note": "Proclaimed holiday (44 JML 2026, General Circular 2026-054)."
+        },
+        {
+          "date": "2026-12-31",
+          "weekday": "Thursday",
+          "name": "New Year's Eve",
+          "rule": "other:proclaimed by the Governor for single years",
+          "stateOfficesCloseOn": "2026-12-31",
+          "closureNote": null,
+          "note": "Proclaimed holiday (45 JML 2026, General Circular 2026-054)."
         }
       ],
       "floatingDays": 0,
       "partialOrLocal": [
-        {
-          "date": null,
-          "name": "Extra Christmas day(s) proclaimed by the Governor",
-          "kind": "optional",
-          "note": "Full paid legal holidays by proclamation (66 JML 2024; 71 JML 2025). Discretionary; no 2026 or 2027 proclamation found yet."
-        },
-        {
-          "date": null,
-          "name": "Extra New Year's day(s) proclaimed by the Governor",
-          "kind": "optional",
-          "note": "Full paid legal holidays by proclamation (67 JML 2024; 74 JML 2025). Discretionary; none found for the next season yet."
-        },
-        {
-          "date": null,
-          "name": "Lundi Gras 2026",
-          "kind": "optional",
-          "note": "Proclaimed holiday 02 JML 2026 (GC 2026-010). In 2026 it fell on the same date as Presidents' Day. For 2027 it would be Mon Feb 8."
-        },
         {
           "date": null,
           "name": "Inauguration Day",
@@ -303,7 +331,7 @@
           "rule": "dayAfterThanksgiving",
           "stateOfficesCloseOn": "2027-11-26",
           "closureNote": null,
-          "note": "Proclaimed by the Governor under R.S. 1:55(B)(3); Civil Service says it is usually proclaimed (confirmed for Nov 29, 2024 and Nov 28, 2025). 2026 and 2027 proclamations not yet issued."
+          "note": "Proclaimed by the Governor under R.S. 1:55(B)(3); Nov 27, 2026 by 43 JML 2026. No 2027 proclamation yet."
         }
       ],
       "floatingDays": 0,
@@ -466,7 +494,7 @@
           "rule": "dayAfterThanksgiving",
           "stateOfficesCloseOn": "2028-11-24",
           "closureNote": null,
-          "note": "Proclaimed by the Governor under R.S. 1:55(B)(3); Civil Service says it is usually proclaimed (confirmed for Nov 29, 2024 and Nov 28, 2025). 2026 and 2027 proclamations not yet issued."
+          "note": "Proclaimed by the Governor under R.S. 1:55(B)(3); Nov 27, 2026 by 43 JML 2026. No 2027 proclamation yet."
         }
       ],
       "floatingDays": 0,
