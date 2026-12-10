@@ -23,6 +23,14 @@
     {
       "title": "HB26-1339, Change Cesar Chavez Day to Farm Workers Day",
       "url": "https://leg.colorado.gov/bills/hb26-1339"
+    },
+    {
+      "title": "Colorado DHR: Time Off & Leave (governor's holidays 2026)",
+      "url": "https://dhr.colorado.gov/state-employees/time-off-leave"
+    },
+    {
+      "title": "Colorado Secretary of State: Holiday Calendar",
+      "url": "https://www.sos.state.co.us/pubs/info_center/holidayCalendar.html"
     }
   ],
   "renamedFederalHolidays": [
@@ -34,7 +42,7 @@
   "excludedConfederateHolidays": [],
   "years": {
     "2026": {
-      "paidHolidays": 11,
+      "paidHolidays": 13,
       "federal": [
         {
           "date": "2026-01-01",
@@ -134,6 +142,24 @@
           "stateOfficesCloseOn": "2026-10-05",
           "closureNote": null,
           "note": "First Monday in October (Oct 5, 2026; Oct 4, 2027). Replaced Columbus Day as a state legal holiday (HB20-1031); it is a DIFFERENT date from the federal Columbus Day, so it is an extra paid day while Columbus Day itself is a normal workday."
+        },
+        {
+          "date": "2026-11-27",
+          "weekday": "Friday",
+          "name": "Day after Thanksgiving",
+          "rule": "other:governor's holiday, declared for single years",
+          "stateOfficesCloseOn": "2026-11-27",
+          "closureNote": null,
+          "note": "Governor's holiday 2026 (C.R.S. 24-11-101): state offices closed, paid administrative leave for permanent employees."
+        },
+        {
+          "date": "2026-12-24",
+          "weekday": "Thursday",
+          "name": "Christmas Eve",
+          "rule": "other:governor's holiday, declared for single years",
+          "stateOfficesCloseOn": "2026-12-24",
+          "closureNote": null,
+          "note": "Governor's holiday 2026 (C.R.S. 24-11-101): state offices closed, paid administrative leave for permanent employees."
         }
       ],
       "floatingDays": 0,
@@ -143,12 +169,6 @@
           "name": "Farm Workers Day (in lieu of another holiday)",
           "kind": "optional",
           "note": "C.R.S. 24-11-112 as amended by HB26-1339: an agency head may allow the day off with pay on March 31 in lieu of another legal holiday in the same fiscal year; the agency stays open. The name applies to 2026 and 2027; later years need a new law. Until 2025: Cesar Chavez Day."
-        },
-        {
-          "date": null,
-          "name": "Governor-declared one-time administrative leave days",
-          "kind": "optional",
-          "note": "Reported for 2025: Fri Nov 28, Wed Dec 24, Fri Dec 26 (administrative leave). Not statutory; nothing found for 2026/2027. Do not count."
         },
         {
           "date": "2026-08-03",
@@ -280,7 +300,7 @@
           "date": null,
           "name": "Governor-declared one-time administrative leave days",
           "kind": "optional",
-          "note": "Reported for 2025: Fri Nov 28, Wed Dec 24, Fri Dec 26 (administrative leave). Not statutory; nothing found for 2026/2027. Do not count."
+          "note": "Not statutory. 2025 (reported): Fri Nov 28, Wed Dec 24, Fri Dec 26. 2026: Fri Nov 27 and Thu Dec 24. Nothing announced for 2027."
         },
         {
           "date": "2027-08-02",
@@ -406,7 +426,7 @@
           "date": null,
           "name": "Governor-declared one-time administrative leave days",
           "kind": "optional",
-          "note": "Reported for 2025: Fri Nov 28, Wed Dec 24, Fri Dec 26 (administrative leave). Not statutory; nothing found for 2026/2027. Do not count."
+          "note": "Not statutory. 2025 (reported): Fri Nov 28, Wed Dec 24, Fri Dec 26. 2026: Fri Nov 27 and Thu Dec 24. Nothing announced for 2027."
         },
         {
           "date": "2028-08-07",

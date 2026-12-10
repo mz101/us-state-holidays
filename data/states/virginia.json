@@ -8,7 +8,7 @@
     "url": "https://www.dhrm.virginia.gov/docs/default-source/default-document-library/2027-pay-and-holiday-calendar.pdf?sfvrsn=19dff6ab_2",
     "title": "2027 Pay and Holiday Calendar (Virginia Department of Human Resource Management, published Sept 2026); Va. Code 2.2-3300 (https://law.lis.virginia.gov/vacode/title2.2/chapter33/section2.2-3300/)",
     "year": 2027,
-    "checked": "2026-10-14"
+    "checked": "2026-12-10"
   },
   "confidence": "high",
   "verified": true,
@@ -19,7 +19,12 @@
       "sun": "mon"
     }
   },
-  "additionalSources": [],
+  "additionalSources": [
+    {
+      "title": "Virginia DHRM: Holiday Schedule and Observances (2026 and 2027)",
+      "url": "https://www.dhrm.virginia.gov/stateemployeeresources/holiday-schedule-and-observances"
+    }
+  ],
   "renamedFederalHolidays": [
     {
       "name": "George Washington Day",
@@ -33,7 +38,7 @@
   "excludedConfederateHolidays": [],
   "years": {
     "2026": {
-      "paidHolidays": 13,
+      "paidHolidays": 14,
       "federal": [
         {
           "date": "2026-01-01",
@@ -142,6 +147,15 @@
           "stateOfficesCloseOn": "2026-11-27",
           "closureNote": null,
           "note": "Statutory: Va. Code 2.2-3300 makes 'the fourth Thursday in November and the Friday next following' Thanksgiving; listed as 'Day After Thanksgiving' on the 2025, 2026 and 2027 DHRM calendars."
+        },
+        {
+          "date": "2026-12-24",
+          "weekday": "Thursday",
+          "name": "Christmas Eve",
+          "rule": "other:additional holiday time, set for each year",
+          "stateOfficesCloseOn": "2026-12-24",
+          "closureNote": null,
+          "note": "Full day (8 hours additional holiday time) on the DHRM 2026 pay and holiday calendar."
         }
       ],
       "floatingDays": 0,
@@ -151,12 +165,6 @@
           "name": "Additional holiday time before Thanksgiving",
           "kind": "half-day",
           "note": "Shown on the DHRM calendar as '4 hours additional holiday time'; granted by the Governor, not statutory, repeated in 2026 and 2027."
-        },
-        {
-          "date": null,
-          "name": "Additional holiday time before Christmas",
-          "kind": "half-day",
-          "note": "Shown on the DHRM calendar as additional holiday time (4 hrs in 2027, 8 hrs in 2026); Governor-granted, amount varies year to year."
         }
       ],
       "electionDay": {

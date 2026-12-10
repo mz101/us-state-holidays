@@ -21,6 +21,10 @@
   },
   "additionalSources": [
     {
+      "title": "Governor of Arkansas: state offices closed on Friday, November 27, 2026 (proclamation)",
+      "url": "https://governor.arkansas.gov/news_post/sanders-closes-state-offices-on-friday-november-27-in-celebration-of-thanksgiving/"
+    },
+    {
       "title": "Arkansas House of Representatives: Christmas Eve and Christmas Day 2021 (closings on December 23 and 24)",
       "url": "https://www.arkansashouse.org/news/post/15097/christmas-eve-and-christmas-day-2021/"
     }
@@ -43,7 +47,7 @@
   ],
   "years": {
     "2026": {
-      "paidHolidays": 10,
+      "paidHolidays": 11,
       "federal": [
         {
           "date": "2026-01-01",
@@ -136,6 +140,15 @@
       ],
       "stateHolidays": [
         {
+          "date": "2026-11-27",
+          "weekday": "Friday",
+          "name": "Day after Thanksgiving",
+          "rule": "other:closed by Governor's proclamation for single years",
+          "stateOfficesCloseOn": "2026-11-27",
+          "closureNote": null,
+          "note": "Governor's proclamation of Nov 4, 2026: State Capitol and state offices closed."
+        },
+        {
           "date": "2026-12-24",
           "weekday": "Thursday",
           "name": "Christmas Eve",
@@ -152,12 +165,6 @@
           "name": "Employee birthday holiday",
           "kind": "floating",
           "note": "Policy 52: each employee is granted one holiday to observe his/her birthday. Counted by Arkansas among its 'eleven (11) paid holidays per year' (Ark. Code 1-5-101(c))."
-        },
-        {
-          "date": "2026-11-27",
-          "name": "Day after Thanksgiving (governor's proclamation)",
-          "kind": "optional",
-          "note": "Not in the statute. Governor Sanders closed state offices the Friday after Thanksgiving by proclamation in 2023 (Nov 24) and 2024 (Nov 29); I could not confirm a 2025 proclamation. A UA Little Rock 2026-27 memo lists Fri Nov 27, 2026 as holiday 'if granted by Governor's proclamation'. Discretionary; not counted."
         },
         {
           "date": null,
@@ -295,7 +302,7 @@
           "date": "2027-11-26",
           "name": "Day after Thanksgiving (governor's proclamation)",
           "kind": "optional",
-          "note": "Not in the statute. Governor Sanders closed state offices the Friday after Thanksgiving by proclamation in 2023 (Nov 24) and 2024 (Nov 29); I could not confirm a 2025 proclamation. A UA Little Rock 2026-27 memo lists Fri Nov 27, 2026 as holiday 'if granted by Governor's proclamation'. Discretionary; not counted."
+          "note": "Not in the statute. The Governor closed state offices on the Friday after Thanksgiving by proclamation in 2023 (Nov 24), 2024 (Nov 29) and 2026 (Nov 27); a 2025 proclamation could not be confirmed. Nothing announced for 2027."
         },
         {
           "date": null,
@@ -433,7 +440,7 @@
           "date": "2028-11-24",
           "name": "Day after Thanksgiving (governor's proclamation)",
           "kind": "optional",
-          "note": "Not in the statute. Governor Sanders closed state offices the Friday after Thanksgiving by proclamation in 2023 (Nov 24) and 2024 (Nov 29); I could not confirm a 2025 proclamation. A UA Little Rock 2026-27 memo lists Fri Nov 27, 2026 as holiday 'if granted by Governor's proclamation'. Discretionary; not counted."
+          "note": "Not in the statute. The Governor closed state offices on the Friday after Thanksgiving by proclamation in 2023 (Nov 24), 2024 (Nov 29) and 2026 (Nov 27); a 2025 proclamation could not be confirmed. Nothing announced for 2027."
         },
         {
           "date": null,

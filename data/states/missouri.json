@@ -6,9 +6,9 @@
   "feed": "https://the-calendar.net/downloads/states/missouri-holidays.ics",
   "source": {
     "url": "https://oa.mo.gov/commissioner/state-holidays",
-    "title": "State Holidays - Missouri Office of Administration (2026 list)",
-    "year": 2026,
-    "checked": "2026-10-14"
+    "title": "State Holidays - Missouri Office of Administration (2026 and 2027 lists)",
+    "year": 2027,
+    "checked": "2026-12-10"
   },
   "confidence": "high",
   "verified": true,
@@ -19,12 +19,17 @@
       "sun": "mon"
     }
   },
-  "additionalSources": [],
+  "additionalSources": [
+    {
+      "title": "Governor of Missouri: Executive Order 26-22, state offices closed on November 27, 2026",
+      "url": "https://governor.mo.gov/actions"
+    }
+  ],
   "renamedFederalHolidays": [],
   "excludedConfederateHolidays": [],
   "years": {
     "2026": {
-      "paidHolidays": 13,
+      "paidHolidays": 14,
       "federal": [
         {
           "date": "2026-01-01",
@@ -132,18 +137,20 @@
           "rule": "fixed:05-08",
           "stateOfficesCloseOn": "2026-05-08",
           "closureNote": null,
-          "note": "Listed on the OA 2026 state holiday list (Fri May 8, 2026). In 2027 May 8 is a Saturday, so under the OA weekend policy it would be observed Fri May 7 (inferred, not yet published)."
+          "note": "Listed on the OA lists: Fri May 8, 2026; observed Fri May 7, 2027 (May 8 is a Saturday)."
+        },
+        {
+          "date": "2026-11-27",
+          "weekday": "Friday",
+          "name": "Day after Thanksgiving",
+          "rule": "other:closed by executive order for single years",
+          "stateOfficesCloseOn": "2026-11-27",
+          "closureNote": null,
+          "note": "Executive Order 26-22 of Nov 6, 2026: state offices closed."
         }
       ],
       "floatingDays": 0,
-      "partialOrLocal": [
-        {
-          "date": "2026-11-27",
-          "name": "Day after Thanksgiving",
-          "kind": "optional",
-          "note": "Not on the OA statutory list. Governors have closed most executive-branch offices on Thanksgiving Friday by annual executive order for decades (EO 24-15 for Nov 29, 2024; EO 25-33 by Gov. Kehoe for Nov 28, 2025; exceptions for public safety). A 2016 report says only 2010 and 2011 were skipped. No order for 2026/2027 found yet."
-        }
-      ],
+      "partialOrLocal": [],
       "electionDay": null
     },
     "2027": {
@@ -255,7 +262,7 @@
           "rule": "fixed:05-08",
           "stateOfficesCloseOn": "2027-05-07",
           "closureNote": null,
-          "note": "Listed on the OA 2026 state holiday list (Fri May 8, 2026). In 2027 May 8 is a Saturday, so under the OA weekend policy it would be observed Fri May 7 (inferred, not yet published)."
+          "note": "Listed on the OA lists: Fri May 8, 2026; observed Fri May 7, 2027 (May 8 is a Saturday)."
         }
       ],
       "floatingDays": 0,
@@ -264,7 +271,7 @@
           "date": "2027-11-26",
           "name": "Day after Thanksgiving",
           "kind": "optional",
-          "note": "Not on the OA statutory list. Governors have closed most executive-branch offices on Thanksgiving Friday by annual executive order for decades (EO 24-15 for Nov 29, 2024; EO 25-33 by Gov. Kehoe for Nov 28, 2025; exceptions for public safety). A 2016 report says only 2010 and 2011 were skipped. No order for 2026/2027 found yet."
+          "note": "Not on the OA statutory list. Governors have closed most executive-branch offices on Thanksgiving Friday by annual executive order for decades (EO 24-15 for 2024, EO 25-33 for 2025, EO 26-22 for 2026). No order for 2027 as of 2026-12-10."
         }
       ],
       "electionDay": null
@@ -378,7 +385,7 @@
           "rule": "fixed:05-08",
           "stateOfficesCloseOn": "2028-05-08",
           "closureNote": null,
-          "note": "Listed on the OA 2026 state holiday list (Fri May 8, 2026). In 2027 May 8 is a Saturday, so under the OA weekend policy it would be observed Fri May 7 (inferred, not yet published)."
+          "note": "Listed on the OA lists: Fri May 8, 2026; observed Fri May 7, 2027 (May 8 is a Saturday)."
         }
       ],
       "floatingDays": 0,
@@ -387,7 +394,7 @@
           "date": "2028-11-24",
           "name": "Day after Thanksgiving",
           "kind": "optional",
-          "note": "Not on the OA statutory list. Governors have closed most executive-branch offices on Thanksgiving Friday by annual executive order for decades (EO 24-15 for Nov 29, 2024; EO 25-33 by Gov. Kehoe for Nov 28, 2025; exceptions for public safety). A 2016 report says only 2010 and 2011 were skipped. No order for 2026/2027 found yet."
+          "note": "Not on the OA statutory list. Governors have closed most executive-branch offices on Thanksgiving Friday by annual executive order for decades (EO 24-15 for 2024, EO 25-33 for 2025, EO 26-22 for 2026). No order for 2027 as of 2026-12-10."
         }
       ],
       "electionDay": null

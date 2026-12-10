@@ -5,10 +5,10 @@
   "page": "https://the-calendar.net/holidays/by-state/kentucky/",
   "feed": "https://the-calendar.net/downloads/states/kentucky-holidays.ics",
   "source": {
-    "url": "https://extranet.personnel.ky.gov/Pages/Leave.aspx",
-    "title": "Kentucky Personnel Cabinet - Holidays and Leave: State Holidays (2026 list); KRS 18A.190, KRS 2.190; Personnel Memo 24-20",
-    "year": 2026,
-    "checked": "2026-10-14"
+    "url": "https://personnel.ky.gov/holidays-and-leave",
+    "title": "Kentucky Personnel Cabinet: State Holidays 2026 and 2027",
+    "year": 2027,
+    "checked": "2026-12-10"
   },
   "confidence": "high",
   "verified": true,
@@ -147,19 +147,19 @@
           "date": "2026-12-24",
           "weekday": "Thursday",
           "name": "Extra day at Christmas",
-          "rule": "other:one extra day next to Dec 25, designated by the Governor (Thu Dec 24 in 2026; Fri Dec 26 in 2025)",
+          "rule": "other:one extra day next to Dec 25, designated by the Governor (Thu Dec 24 in 2026; Thu Dec 23 in 2027)",
           "stateOfficesCloseOn": "2026-12-24",
           "closureNote": null,
-          "note": "KRS 18A.190(1)(j). Employees get two days around Christmas. 2027 designation not yet published (Dec 25, 2027 is a Saturday)."
+          "note": "KRS 18A.190(1)(j). Two days at Christmas: Thu Dec 24 and Fri Dec 25, 2026; Thu Dec 23 and Fri Dec 24, 2027."
         },
         {
           "date": "2026-12-31",
           "weekday": "Thursday",
           "name": "Extra day at New Year's",
-          "rule": "other:one extra day next to Jan 1, designated by the Governor (Dec 31, 2026 for New Year's 2027; Jan 2, 2026 for New Year's 2026)",
+          "rule": "other:one extra day next to Jan 1, designated by the Governor (Thu Dec 31, 2026 for New Year's 2027; Thu Dec 30, 2027 for New Year's 2028)",
           "stateOfficesCloseOn": "2026-12-31",
           "closureNote": null,
-          "note": "KRS 18A.190(1)(a). Two days around New Year's."
+          "note": "KRS 18A.190(1)(a). Two days at New Year's: Thu Dec 31, 2026 and Fri Jan 1, 2027; Thu Dec 30 and Fri Dec 31, 2027."
         }
       ],
       "floatingDays": 0,
@@ -280,22 +280,22 @@
           "note": "KRS 18A.190(1)(i): Thanksgiving 'plus one extra day' designated by the Governor (the Friday after Thanksgiving)."
         },
         {
-          "date": null,
-          "weekday": null,
+          "date": "2027-12-23",
+          "weekday": "Thursday",
           "name": "Extra day at Christmas",
-          "rule": "other:one extra day next to Dec 25, designated by the Governor (Thu Dec 24 in 2026; Fri Dec 26 in 2025)",
-          "stateOfficesCloseOn": null,
-          "closureNote": "Date set each year by the Governor; not announced yet.",
-          "note": "KRS 18A.190(1)(j). Employees get two days around Christmas. 2027 designation not yet published (Dec 25, 2027 is a Saturday)."
+          "rule": "other:one extra day next to Dec 25, designated by the Governor (Thu Dec 24 in 2026; Thu Dec 23 in 2027)",
+          "stateOfficesCloseOn": "2027-12-23",
+          "closureNote": null,
+          "note": "KRS 18A.190(1)(j). Two days at Christmas: Thu Dec 24 and Fri Dec 25, 2026; Thu Dec 23 and Fri Dec 24, 2027."
         },
         {
-          "date": null,
-          "weekday": null,
+          "date": "2027-12-30",
+          "weekday": "Thursday",
           "name": "Extra day at New Year's",
-          "rule": "other:one extra day next to Jan 1, designated by the Governor (Dec 31, 2026 for New Year's 2027; Jan 2, 2026 for New Year's 2026)",
-          "stateOfficesCloseOn": null,
-          "closureNote": "Date set each year by the Governor; not announced yet.",
-          "note": "KRS 18A.190(1)(a). Two days around New Year's."
+          "rule": "other:one extra day next to Jan 1, designated by the Governor (Thu Dec 31, 2026 for New Year's 2027; Thu Dec 30, 2027 for New Year's 2028)",
+          "stateOfficesCloseOn": "2027-12-30",
+          "closureNote": null,
+          "note": "KRS 18A.190(1)(a). Two days at New Year's: Thu Dec 31, 2026 and Fri Jan 1, 2027; Thu Dec 30 and Fri Dec 31, 2027."
         }
       ],
       "floatingDays": 0,
@@ -428,19 +428,19 @@
           "date": null,
           "weekday": null,
           "name": "Extra day at Christmas",
-          "rule": "other:one extra day next to Dec 25, designated by the Governor (Thu Dec 24 in 2026; Fri Dec 26 in 2025)",
+          "rule": "other:one extra day next to Dec 25, designated by the Governor (Thu Dec 24 in 2026; Thu Dec 23 in 2027)",
           "stateOfficesCloseOn": null,
           "closureNote": "Date set each year by the Governor; not announced yet.",
-          "note": "KRS 18A.190(1)(j). Employees get two days around Christmas. 2027 designation not yet published (Dec 25, 2027 is a Saturday)."
+          "note": "KRS 18A.190(1)(j). Two days at Christmas: Thu Dec 24 and Fri Dec 25, 2026; Thu Dec 23 and Fri Dec 24, 2027."
         },
         {
           "date": null,
           "weekday": null,
           "name": "Extra day at New Year's",
-          "rule": "other:one extra day next to Jan 1, designated by the Governor (Dec 31, 2026 for New Year's 2027; Jan 2, 2026 for New Year's 2026)",
+          "rule": "other:one extra day next to Jan 1, designated by the Governor (Thu Dec 31, 2026 for New Year's 2027; Thu Dec 30, 2027 for New Year's 2028)",
           "stateOfficesCloseOn": null,
           "closureNote": "Date set each year by the Governor; not announced yet.",
-          "note": "KRS 18A.190(1)(a). Two days around New Year's."
+          "note": "KRS 18A.190(1)(a). Two days at New Year's: Thu Dec 31, 2026 and Fri Jan 1, 2027; Thu Dec 30 and Fri Dec 31, 2027."
         }
       ],
       "floatingDays": 0,

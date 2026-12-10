@@ -1100,6 +1100,230 @@
     },
     {
       "rank": 3,
+      "state": "Tennessee",
+      "abbr": "TN",
+      "longWeekends": 11,
+      "threeDay": 9,
+      "fourDayOrLonger": 2,
+      "daysOffInLongWeekends": 35,
+      "weekends": [
+        {
+          "start": "2026-12-31",
+          "end": "2027-01-03",
+          "days": 4,
+          "occasion": "New Year's Day",
+          "closureDays": [
+            {
+              "date": "2026-12-31",
+              "weekday": "Thursday",
+              "holidays": [
+                "New Year's Eve"
+              ]
+            },
+            {
+              "date": "2027-01-01",
+              "weekday": "Friday",
+              "holidays": [
+                "New Year's Day"
+              ]
+            }
+          ]
+        },
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-18",
+          "days": 3,
+          "occasion": "Martin Luther King Jr. Day",
+          "closureDays": [
+            {
+              "date": "2027-01-18",
+              "weekday": "Monday",
+              "holidays": [
+                "Martin Luther King Jr. Day"
+              ]
+            }
+          ]
+        },
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-15",
+          "days": 3,
+          "occasion": "Presidents' Day",
+          "closureDays": [
+            {
+              "date": "2027-02-15",
+              "weekday": "Monday",
+              "holidays": [
+                "Presidents’ Day (Washington's Birthday)"
+              ]
+            }
+          ]
+        },
+        {
+          "start": "2027-03-26",
+          "end": "2027-03-28",
+          "days": 3,
+          "occasion": "Good Friday",
+          "closureDays": [
+            {
+              "date": "2027-03-26",
+              "weekday": "Friday",
+              "holidays": [
+                "Good Friday"
+              ]
+            }
+          ]
+        },
+        {
+          "start": "2027-05-29",
+          "end": "2027-05-31",
+          "days": 3,
+          "occasion": "Memorial Day",
+          "closureDays": [
+            {
+              "date": "2027-05-31",
+              "weekday": "Monday",
+              "holidays": [
+                "Memorial Day"
+              ]
+            }
+          ]
+        },
+        {
+          "start": "2027-06-18",
+          "end": "2027-06-20",
+          "days": 3,
+          "occasion": "Juneteenth",
+          "closureDays": [
+            {
+              "date": "2027-06-18",
+              "weekday": "Friday",
+              "holidays": [
+                "Juneteenth National Independence Day"
+              ]
+            }
+          ]
+        },
+        {
+          "start": "2027-07-03",
+          "end": "2027-07-05",
+          "days": 3,
+          "occasion": "Independence Day",
+          "closureDays": [
+            {
+              "date": "2027-07-05",
+              "weekday": "Monday",
+              "holidays": [
+                "Independence Day"
+              ]
+            }
+          ]
+        },
+        {
+          "start": "2027-09-04",
+          "end": "2027-09-06",
+          "days": 3,
+          "occasion": "Labor Day",
+          "closureDays": [
+            {
+              "date": "2027-09-06",
+              "weekday": "Monday",
+              "holidays": [
+                "Labor Day"
+              ]
+            }
+          ]
+        },
+        {
+          "start": "2027-11-25",
+          "end": "2027-11-28",
+          "days": 4,
+          "occasion": "Thanksgiving",
+          "closureDays": [
+            {
+              "date": "2027-11-25",
+              "weekday": "Thursday",
+              "holidays": [
+                "Thanksgiving Day"
+              ]
+            },
+            {
+              "date": "2027-11-26",
+              "weekday": "Friday",
+              "holidays": [
+                "Day after Thanksgiving"
+              ]
+            }
+          ]
+        },
+        {
+          "start": "2027-12-24",
+          "end": "2027-12-26",
+          "days": 3,
+          "occasion": "Christmas",
+          "closureDays": [
+            {
+              "date": "2027-12-24",
+              "weekday": "Friday",
+              "holidays": [
+                "Christmas Day"
+              ]
+            }
+          ]
+        },
+        {
+          "start": "2027-12-31",
+          "end": "2028-01-02",
+          "days": 3,
+          "occasion": "New Year's Day 2028 (observed)",
+          "closureDays": [
+            {
+              "date": "2027-12-31",
+              "weekday": "Friday",
+              "holidays": [
+                "New Year's Day 2028 (observed)"
+              ]
+            }
+          ]
+        }
+      ],
+      "bridgeDays": [
+        {
+          "vacationDay": "2027-11-12",
+          "weekday": "Friday",
+          "occasion": "Veterans Day",
+          "start": "2027-11-11",
+          "end": "2027-11-14",
+          "days": 4
+        }
+      ],
+      "christmasNewYear": {
+        "start": "2027-12-24",
+        "end": "2028-01-02",
+        "days": 10,
+        "vacationDays": 4,
+        "vacationDates": [
+          "2027-12-27",
+          "2027-12-28",
+          "2027-12-29",
+          "2027-12-30"
+        ]
+      },
+      "holidaysWithoutWeekdayClosure": [],
+      "holidaysDateNotSet": [],
+      "federalHolidaysOfficesOpen": [
+        "Columbus Day / Indigenous Peoples’ Day"
+      ],
+      "floatingDays": 0,
+      "source": {
+        "url": "https://www.tn.gov/about-tn/state-holidays.html",
+        "title": "State Holidays - About Tennessee (TN.gov) [2026 closure list]; HR Support 'What are TN State Government holidays?'; State of Tennessee Attendance & Leave Manual ch. 7 (https://www.tn.gov/content/dam/tn/hr/documents/ALManual.pdf)",
+        "year": 2026,
+        "checked": "2026-12-10"
+      }
+    },
+    {
+      "rank": 3,
       "state": "Connecticut",
       "abbr": "CT",
       "longWeekends": 11,
@@ -1754,9 +1978,9 @@
       "floatingDays": 0,
       "source": {
         "url": "https://oa.mo.gov/commissioner/state-holidays",
-        "title": "State Holidays - Missouri Office of Administration (2026 list)",
-        "year": 2026,
-        "checked": "2026-10-14"
+        "title": "State Holidays - Missouri Office of Administration (2026 and 2027 lists)",
+        "year": 2027,
+        "checked": "2026-12-10"
       }
     },
     {
@@ -2188,223 +2412,6 @@
         "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/policies/ac/26-14.pdf",
         "title": "Administrative Circular 26-14 - Holidays - 2027 (PA Office of Administration, 6 Oct 2026; Executive Board resolution BD-26-001)",
         "year": 2027,
-        "checked": "2026-10-14"
-      }
-    },
-    {
-      "rank": 3,
-      "state": "Tennessee",
-      "abbr": "TN",
-      "longWeekends": 11,
-      "threeDay": 10,
-      "fourDayOrLonger": 1,
-      "daysOffInLongWeekends": 34,
-      "weekends": [
-        {
-          "start": "2027-01-01",
-          "end": "2027-01-03",
-          "days": 3,
-          "occasion": "New Year's Day",
-          "closureDays": [
-            {
-              "date": "2027-01-01",
-              "weekday": "Friday",
-              "holidays": [
-                "New Year's Day"
-              ]
-            }
-          ]
-        },
-        {
-          "start": "2027-01-16",
-          "end": "2027-01-18",
-          "days": 3,
-          "occasion": "Martin Luther King Jr. Day",
-          "closureDays": [
-            {
-              "date": "2027-01-18",
-              "weekday": "Monday",
-              "holidays": [
-                "Martin Luther King Jr. Day"
-              ]
-            }
-          ]
-        },
-        {
-          "start": "2027-02-13",
-          "end": "2027-02-15",
-          "days": 3,
-          "occasion": "Presidents' Day",
-          "closureDays": [
-            {
-              "date": "2027-02-15",
-              "weekday": "Monday",
-              "holidays": [
-                "Presidents’ Day (Washington's Birthday)"
-              ]
-            }
-          ]
-        },
-        {
-          "start": "2027-03-26",
-          "end": "2027-03-28",
-          "days": 3,
-          "occasion": "Good Friday",
-          "closureDays": [
-            {
-              "date": "2027-03-26",
-              "weekday": "Friday",
-              "holidays": [
-                "Good Friday"
-              ]
-            }
-          ]
-        },
-        {
-          "start": "2027-05-29",
-          "end": "2027-05-31",
-          "days": 3,
-          "occasion": "Memorial Day",
-          "closureDays": [
-            {
-              "date": "2027-05-31",
-              "weekday": "Monday",
-              "holidays": [
-                "Memorial Day"
-              ]
-            }
-          ]
-        },
-        {
-          "start": "2027-06-18",
-          "end": "2027-06-20",
-          "days": 3,
-          "occasion": "Juneteenth",
-          "closureDays": [
-            {
-              "date": "2027-06-18",
-              "weekday": "Friday",
-              "holidays": [
-                "Juneteenth National Independence Day"
-              ]
-            }
-          ]
-        },
-        {
-          "start": "2027-07-03",
-          "end": "2027-07-05",
-          "days": 3,
-          "occasion": "Independence Day",
-          "closureDays": [
-            {
-              "date": "2027-07-05",
-              "weekday": "Monday",
-              "holidays": [
-                "Independence Day"
-              ]
-            }
-          ]
-        },
-        {
-          "start": "2027-09-04",
-          "end": "2027-09-06",
-          "days": 3,
-          "occasion": "Labor Day",
-          "closureDays": [
-            {
-              "date": "2027-09-06",
-              "weekday": "Monday",
-              "holidays": [
-                "Labor Day"
-              ]
-            }
-          ]
-        },
-        {
-          "start": "2027-11-25",
-          "end": "2027-11-28",
-          "days": 4,
-          "occasion": "Thanksgiving",
-          "closureDays": [
-            {
-              "date": "2027-11-25",
-              "weekday": "Thursday",
-              "holidays": [
-                "Thanksgiving Day"
-              ]
-            },
-            {
-              "date": "2027-11-26",
-              "weekday": "Friday",
-              "holidays": [
-                "Day after Thanksgiving"
-              ]
-            }
-          ]
-        },
-        {
-          "start": "2027-12-24",
-          "end": "2027-12-26",
-          "days": 3,
-          "occasion": "Christmas",
-          "closureDays": [
-            {
-              "date": "2027-12-24",
-              "weekday": "Friday",
-              "holidays": [
-                "Christmas Day"
-              ]
-            }
-          ]
-        },
-        {
-          "start": "2027-12-31",
-          "end": "2028-01-02",
-          "days": 3,
-          "occasion": "New Year's Day 2028 (observed)",
-          "closureDays": [
-            {
-              "date": "2027-12-31",
-              "weekday": "Friday",
-              "holidays": [
-                "New Year's Day 2028 (observed)"
-              ]
-            }
-          ]
-        }
-      ],
-      "bridgeDays": [
-        {
-          "vacationDay": "2027-11-12",
-          "weekday": "Friday",
-          "occasion": "Veterans Day",
-          "start": "2027-11-11",
-          "end": "2027-11-14",
-          "days": 4
-        }
-      ],
-      "christmasNewYear": {
-        "start": "2027-12-24",
-        "end": "2028-01-02",
-        "days": 10,
-        "vacationDays": 4,
-        "vacationDates": [
-          "2027-12-27",
-          "2027-12-28",
-          "2027-12-29",
-          "2027-12-30"
-        ]
-      },
-      "holidaysWithoutWeekdayClosure": [],
-      "holidaysDateNotSet": [],
-      "federalHolidaysOfficesOpen": [
-        "Columbus Day / Indigenous Peoples’ Day"
-      ],
-      "floatingDays": 0,
-      "source": {
-        "url": "https://www.tn.gov/about-tn/state-holidays.html",
-        "title": "State Holidays - About Tennessee (TN.gov) [2026 closure list]; HR Support 'What are TN State Government holidays?'; State of Tennessee Attendance & Leave Manual ch. 7 (https://www.tn.gov/content/dam/tn/hr/documents/ALManual.pdf)",
-        "year": 2026,
         "checked": "2026-10-14"
       }
     },
@@ -2851,7 +2858,7 @@
         "url": "https://www.dhrm.virginia.gov/docs/default-source/default-document-library/2027-pay-and-holiday-calendar.pdf?sfvrsn=19dff6ab_2",
         "title": "2027 Pay and Holiday Calendar (Virginia Department of Human Resource Management, published Sept 2026); Va. Code 2.2-3300 (https://law.lis.virginia.gov/vacode/title2.2/chapter33/section2.2-3300/)",
         "year": 2027,
-        "checked": "2026-10-14"
+        "checked": "2026-12-10"
       }
     },
     {
@@ -5821,10 +5828,10 @@
       "federalHolidaysOfficesOpen": [],
       "floatingDays": 1,
       "source": {
-        "url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2025RS/HB165-enr.pdf",
-        "title": "HB165 (2025 RS, enrolled; amends Ala. Code 1-3-8, adds Juneteenth, effective 2025-06-01) + Alabama State Personnel Board Rule 670-X-12-.01 (Holidays) + RSA 2026 state holiday list (rsa-al.gov/about-rsa/holidays/)",
-        "year": 2026,
-        "checked": "2026-10-14"
+        "url": "https://personnel.alabama.gov/state-holidays/",
+        "title": "Alabama State Personnel Department: Official State Holidays 2026 and 2027",
+        "year": 2027,
+        "checked": "2026-12-10"
       }
     },
     {
@@ -6638,9 +6645,9 @@
       "state": "Kentucky",
       "abbr": "KY",
       "longWeekends": 9,
-      "threeDay": 7,
-      "fourDayOrLonger": 2,
-      "daysOffInLongWeekends": 29,
+      "threeDay": 5,
+      "fourDayOrLonger": 4,
+      "daysOffInLongWeekends": 31,
       "weekends": [
         {
           "start": "2026-12-31",
@@ -6762,11 +6769,18 @@
           ]
         },
         {
-          "start": "2027-12-24",
+          "start": "2027-12-23",
           "end": "2027-12-26",
-          "days": 3,
+          "days": 4,
           "occasion": "Christmas",
           "closureDays": [
+            {
+              "date": "2027-12-23",
+              "weekday": "Thursday",
+              "holidays": [
+                "Extra day at Christmas"
+              ]
+            },
             {
               "date": "2027-12-24",
               "weekday": "Friday",
@@ -6777,11 +6791,18 @@
           ]
         },
         {
-          "start": "2027-12-31",
+          "start": "2027-12-30",
           "end": "2028-01-02",
-          "days": 3,
+          "days": 4,
           "occasion": "New Year's Day 2028 (observed)",
           "closureDays": [
+            {
+              "date": "2027-12-30",
+              "weekday": "Thursday",
+              "holidays": [
+                "Extra day at New Year's"
+              ]
+            },
             {
               "date": "2027-12-31",
               "weekday": "Friday",
@@ -6803,32 +6824,28 @@
         }
       ],
       "christmasNewYear": {
-        "start": "2027-12-24",
+        "start": "2027-12-23",
         "end": "2028-01-02",
-        "days": 10,
-        "vacationDays": 4,
+        "days": 11,
+        "vacationDays": 3,
         "vacationDates": [
           "2027-12-27",
           "2027-12-28",
-          "2027-12-29",
-          "2027-12-30"
+          "2027-12-29"
         ]
       },
       "holidaysWithoutWeekdayClosure": [],
-      "holidaysDateNotSet": [
-        "Extra day at Christmas",
-        "Extra day at New Year's"
-      ],
+      "holidaysDateNotSet": [],
       "federalHolidaysOfficesOpen": [
         "Presidents’ Day (Washington's Birthday)",
         "Columbus Day / Indigenous Peoples’ Day"
       ],
       "floatingDays": 0,
       "source": {
-        "url": "https://extranet.personnel.ky.gov/Pages/Leave.aspx",
-        "title": "Kentucky Personnel Cabinet - Holidays and Leave: State Holidays (2026 list); KRS 18A.190, KRS 2.190; Personnel Memo 24-20",
-        "year": 2026,
-        "checked": "2026-10-14"
+        "url": "https://personnel.ky.gov/holidays-and-leave",
+        "title": "Kentucky Personnel Cabinet: State Holidays 2026 and 2027",
+        "year": 2027,
+        "checked": "2026-12-10"
       }
     },
     {
@@ -8562,16 +8579,23 @@
       "state": "Florida",
       "abbr": "FL",
       "longWeekends": 8,
-      "threeDay": 7,
-      "fourDayOrLonger": 1,
-      "daysOffInLongWeekends": 25,
+      "threeDay": 6,
+      "fourDayOrLonger": 2,
+      "daysOffInLongWeekends": 26,
       "weekends": [
         {
-          "start": "2027-01-01",
+          "start": "2026-12-31",
           "end": "2027-01-03",
-          "days": 3,
+          "days": 4,
           "occasion": "New Year's Day",
           "closureDays": [
+            {
+              "date": "2026-12-31",
+              "weekday": "Thursday",
+              "holidays": [
+                "New Year's Eve"
+              ]
+            },
             {
               "date": "2027-01-01",
               "weekday": "Friday",
@@ -8728,7 +8752,7 @@
         "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html",
         "title": "Florida Statutes s. 110.117 'Paid holidays' (2026 online edition); s. 683.01 'Legal holidays'",
         "year": 2026,
-        "checked": "2026-10-14"
+        "checked": "2026-12-10"
       }
     },
     {
@@ -8900,9 +8924,9 @@
       "floatingDays": 0,
       "source": {
         "url": "https://das.iowa.gov/state-employees/state-accounting/centralized-payroll/state-holidays",
-        "title": "Iowa DAS Centralized Payroll - State Holidays 2026 (posted 12/29/25) and Iowa Code 2026 section 1C.2 'Paid holidays'",
-        "year": 2026,
-        "checked": "2026-10-14"
+        "title": "Iowa DAS Centralized Payroll: State Holidays 2026 and 2027 (page dated 11/24/26) and Iowa Code 2026 section 1C.2 'Paid holidays'",
+        "year": 2027,
+        "checked": "2026-12-10"
       }
     },
     {

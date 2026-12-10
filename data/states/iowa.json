@@ -6,9 +6,9 @@
   "feed": "https://the-calendar.net/downloads/states/iowa-holidays.ics",
   "source": {
     "url": "https://das.iowa.gov/state-employees/state-accounting/centralized-payroll/state-holidays",
-    "title": "Iowa DAS Centralized Payroll - State Holidays 2026 (posted 12/29/25) and Iowa Code 2026 section 1C.2 'Paid holidays'",
-    "year": 2026,
-    "checked": "2026-10-14"
+    "title": "Iowa DAS Centralized Payroll: State Holidays 2026 and 2027 (page dated 11/24/26) and Iowa Code 2026 section 1C.2 'Paid holidays'",
+    "year": 2027,
+    "checked": "2026-12-10"
   },
   "confidence": "high",
   "verified": true,
@@ -19,12 +19,17 @@
       "sun": "mon"
     }
   },
-  "additionalSources": [],
+  "additionalSources": [
+    {
+      "title": "Iowa Department for the Blind: closings on November 25–27 and December 24–25 (November 24, 2026)",
+      "url": "https://blind.iowa.gov/press-release/2026-11-24/idb-closed-november-25-27"
+    }
+  ],
   "renamedFederalHolidays": [],
   "excludedConfederateHolidays": [],
   "years": {
     "2026": {
-      "paidHolidays": 9,
+      "paidHolidays": 11,
       "federal": [
         {
           "date": "2026-01-01",
@@ -117,6 +122,15 @@
       ],
       "stateHolidays": [
         {
+          "date": "2026-11-25",
+          "weekday": "Wednesday",
+          "name": "Day before Thanksgiving",
+          "rule": "other:added for single years (Iowa Code 1C.2(2)(b))",
+          "stateOfficesCloseOn": "2026-11-25",
+          "closureNote": null,
+          "note": "On the DAS State Holidays list for 2026 (Wed Nov 25)."
+        },
+        {
           "date": "2026-11-27",
           "weekday": "Friday",
           "name": "Day after Thanksgiving",
@@ -124,6 +138,15 @@
           "stateOfficesCloseOn": "2026-11-27",
           "closureNote": null,
           "note": "Statutory (Iowa Code 1C.2(1)(h)). Fri Nov 27, 2026; Fri Nov 26, 2027."
+        },
+        {
+          "date": "2026-12-24",
+          "weekday": "Thursday",
+          "name": "Christmas Eve",
+          "rule": "other:added for single years (Iowa Code 1C.2(2)(b))",
+          "stateOfficesCloseOn": "2026-12-24",
+          "closureNote": null,
+          "note": "On the DAS State Holidays list for 2026 (Thu Dec 24)."
         }
       ],
       "floatingDays": 0,
@@ -133,12 +156,6 @@
           "name": "Two paid leave days added to vacation allowance",
           "kind": "floating",
           "note": "Iowa Code 1C.2(2)(a); up to four more days may be granted to implement union contracts. These are added to vacation, not scheduled holidays, so they should not be counted as holidays."
-        },
-        {
-          "date": null,
-          "name": "Governor-granted additional paid holidays",
-          "kind": "optional",
-          "note": "Discretionary under Iowa Code 1C.2(2)(b). Reported as banked vacation hours at the University of Iowa. No announcement found for 2026 or 2027."
         },
         {
           "date": "2026-02-12",
@@ -264,7 +281,7 @@
           "date": null,
           "name": "Governor-granted additional paid holidays",
           "kind": "optional",
-          "note": "Discretionary under Iowa Code 1C.2(2)(b). Reported as banked vacation hours at the University of Iowa. No announcement found for 2026 or 2027."
+          "note": "Discretionary under Iowa Code 1C.2(2)(b). 2026: both days on the DAS list. The DAS list for 2027 has no additional day as of 2026-12-10."
         },
         {
           "date": "2027-02-12",
@@ -390,7 +407,7 @@
           "date": null,
           "name": "Governor-granted additional paid holidays",
           "kind": "optional",
-          "note": "Discretionary under Iowa Code 1C.2(2)(b). Reported as banked vacation hours at the University of Iowa. No announcement found for 2026 or 2027."
+          "note": "Discretionary under Iowa Code 1C.2(2)(b). 2026: both days on the DAS list. The DAS list for 2027 has no additional day as of 2026-12-10."
         },
         {
           "date": "2028-02-12",

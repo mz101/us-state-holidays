@@ -307,16 +307,16 @@
           "rule": "fixed:05-08",
           "dateISO": "2027-05-08",
           "weekday": "Saturday",
-          "note": "Listed on the OA 2026 state holiday list (Fri May 8, 2026). In 2027 May 8 is a Saturday, so under the OA weekend policy it would be observed Fri May 7 (inferred, not yet published)."
+          "note": "Listed on the OA lists: Fri May 8, 2026; observed Fri May 7, 2027 (May 8 is a Saturday)."
         }
       ],
       "federalOfficesOpen": [],
       "floatingDays": 0,
       "source": {
         "url": "https://oa.mo.gov/commissioner/state-holidays",
-        "title": "State Holidays - Missouri Office of Administration (2026 list)",
-        "year": 2026,
-        "checked": "2026-10-14"
+        "title": "State Holidays - Missouri Office of Administration (2026 and 2027 lists)",
+        "year": 2027,
+        "checked": "2026-12-10"
       },
       "confidence": "high"
     },
@@ -444,7 +444,7 @@
         "url": "https://www.dhrm.virginia.gov/docs/default-source/default-document-library/2027-pay-and-holiday-calendar.pdf?sfvrsn=19dff6ab_2",
         "title": "2027 Pay and Holiday Calendar (Virginia Department of Human Resource Management, published Sept 2026); Va. Code 2.2-3300 (https://law.lis.virginia.gov/vacode/title2.2/chapter33/section2.2-3300/)",
         "year": 2027,
-        "checked": "2026-10-14"
+        "checked": "2026-12-10"
       },
       "confidence": "high"
     },
@@ -498,17 +498,17 @@
         },
         {
           "name": "Extra day at Christmas",
-          "rule": "other:one extra day next to Dec 25, designated by the Governor (Thu Dec 24 in 2026; Fri Dec 26 in 2025)",
-          "dateISO": null,
-          "weekday": null,
-          "note": "KRS 18A.190(1)(j). Employees get two days around Christmas. 2027 designation not yet published (Dec 25, 2027 is a Saturday)."
+          "rule": "other:one extra day next to Dec 25, designated by the Governor (Thu Dec 24 in 2026; Thu Dec 23 in 2027)",
+          "dateISO": "2027-12-23",
+          "weekday": "Thursday",
+          "note": "KRS 18A.190(1)(j). Two days at Christmas: Thu Dec 24 and Fri Dec 25, 2026; Thu Dec 23 and Fri Dec 24, 2027."
         },
         {
           "name": "Extra day at New Year's",
-          "rule": "other:one extra day next to Jan 1, designated by the Governor (Dec 31, 2026 for New Year's 2027; Jan 2, 2026 for New Year's 2026)",
-          "dateISO": null,
-          "weekday": null,
-          "note": "KRS 18A.190(1)(a). Two days around New Year's."
+          "rule": "other:one extra day next to Jan 1, designated by the Governor (Thu Dec 31, 2026 for New Year's 2027; Thu Dec 30, 2027 for New Year's 2028)",
+          "dateISO": "2027-12-30",
+          "weekday": "Thursday",
+          "note": "KRS 18A.190(1)(a). Two days at New Year's: Thu Dec 31, 2026 and Fri Jan 1, 2027; Thu Dec 30 and Fri Dec 31, 2027."
         }
       ],
       "federalOfficesOpen": [
@@ -517,10 +517,10 @@
       ],
       "floatingDays": 0,
       "source": {
-        "url": "https://extranet.personnel.ky.gov/Pages/Leave.aspx",
-        "title": "Kentucky Personnel Cabinet - Holidays and Leave: State Holidays (2026 list); KRS 18A.190, KRS 2.190; Personnel Memo 24-20",
-        "year": 2026,
-        "checked": "2026-10-14"
+        "url": "https://personnel.ky.gov/holidays-and-leave",
+        "title": "Kentucky Personnel Cabinet: State Holidays 2026 and 2027",
+        "year": 2027,
+        "checked": "2026-12-10"
       },
       "confidence": "high"
     },
@@ -797,7 +797,7 @@
         "url": "https://www.tn.gov/about-tn/state-holidays.html",
         "title": "State Holidays - About Tennessee (TN.gov) [2026 closure list]; HR Support 'What are TN State Government holidays?'; State of Tennessee Attendance & Leave Manual ch. 7 (https://www.tn.gov/content/dam/tn/hr/documents/ALManual.pdf)",
         "year": 2026,
-        "checked": "2026-10-14"
+        "checked": "2026-12-10"
       },
       "confidence": "medium"
     },
@@ -912,10 +912,10 @@
       "federalOfficesOpen": [],
       "floatingDays": 1,
       "source": {
-        "url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2025RS/HB165-enr.pdf",
-        "title": "HB165 (2025 RS, enrolled; amends Ala. Code 1-3-8, adds Juneteenth, effective 2025-06-01) + Alabama State Personnel Board Rule 670-X-12-.01 (Holidays) + RSA 2026 state holiday list (rsa-al.gov/about-rsa/holidays/)",
-        "year": 2026,
-        "checked": "2026-10-14"
+        "url": "https://personnel.alabama.gov/state-holidays/",
+        "title": "Alabama State Personnel Department: Official State Holidays 2026 and 2027",
+        "year": 2027,
+        "checked": "2026-12-10"
       },
       "confidence": "high"
     },
@@ -1429,7 +1429,7 @@
         "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html",
         "title": "Florida Statutes s. 110.117 'Paid holidays' (2026 online edition); s. 683.01 'Legal holidays'",
         "year": 2026,
-        "checked": "2026-10-14"
+        "checked": "2026-12-10"
       },
       "confidence": "high"
     },
@@ -1456,9 +1456,9 @@
       "floatingDays": 0,
       "source": {
         "url": "https://das.iowa.gov/state-employees/state-accounting/centralized-payroll/state-holidays",
-        "title": "Iowa DAS Centralized Payroll - State Holidays 2026 (posted 12/29/25) and Iowa Code 2026 section 1C.2 'Paid holidays'",
-        "year": 2026,
-        "checked": "2026-10-14"
+        "title": "Iowa DAS Centralized Payroll: State Holidays 2026 and 2027 (page dated 11/24/26) and Iowa Code 2026 section 1C.2 'Paid holidays'",
+        "year": 2027,
+        "checked": "2026-12-10"
       },
       "confidence": "high"
     },

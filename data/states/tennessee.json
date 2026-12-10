@@ -8,7 +8,7 @@
     "url": "https://www.tn.gov/about-tn/state-holidays.html",
     "title": "State Holidays - About Tennessee (TN.gov) [2026 closure list]; HR Support 'What are TN State Government holidays?'; State of Tennessee Attendance & Leave Manual ch. 7 (https://www.tn.gov/content/dam/tn/hr/documents/ALManual.pdf)",
     "year": 2026,
-    "checked": "2026-10-14"
+    "checked": "2026-12-10"
   },
   "confidence": "medium",
   "verified": true,
@@ -19,7 +19,12 @@
       "sun": "mon"
     }
   },
-  "additionalSources": [],
+  "additionalSources": [
+    {
+      "title": "Tennessee Comptroller of the Treasury: calendar of events (office closings)",
+      "url": "https://comptroller.tn.gov/events.global.html"
+    }
+  ],
   "renamedFederalHolidays": [
     {
       "name": "Washington Day (statutory name; shown as 'President's Day' on the TN.gov closure list)",
@@ -29,7 +34,7 @@
   "excludedConfederateHolidays": [],
   "years": {
     "2026": {
-      "paidHolidays": 12,
+      "paidHolidays": 15,
       "federal": [
         {
           "date": "2026-01-01",
@@ -122,6 +127,15 @@
       ],
       "stateHolidays": [
         {
+          "date": "2026-01-02",
+          "weekday": "Friday",
+          "name": "Day after New Year's Day",
+          "rule": "other:closing day approved by the Governor for single years",
+          "stateOfficesCloseOn": "2026-01-02",
+          "closureNote": null,
+          "note": "Additional closing day approved by the Governor (state holiday list 2026)."
+        },
+        {
           "date": "2026-04-03",
           "weekday": "Friday",
           "name": "Good Friday",
@@ -138,17 +152,28 @@
           "stateOfficesCloseOn": "2026-11-27",
           "closureNote": null,
           "note": "Governor substitutes the Friday after Thanksgiving for Columbus Day under T.C.A. 4-4-105(a)(3); decision is made each year (A&L Manual 7.01), done on the 2025 and 2026 lists. Net effect: Columbus Day is not observed, day after Thanksgiving is."
+        },
+        {
+          "date": "2026-12-24",
+          "weekday": "Thursday",
+          "name": "Christmas Eve",
+          "rule": "other:closing day approved by the Governor for single years",
+          "stateOfficesCloseOn": "2026-12-24",
+          "closureNote": null,
+          "note": "Additional closing day approved by the Governor (state holiday list 2026); Comptroller offices closed."
+        },
+        {
+          "date": "2026-12-31",
+          "weekday": "Thursday",
+          "name": "New Year's Eve",
+          "rule": "other:closing day approved by the Governor for single years",
+          "stateOfficesCloseOn": "2026-12-31",
+          "closureNote": null,
+          "note": "Additional closing day approved by the Governor (state holiday list 2026); Comptroller offices closed."
         }
       ],
       "floatingDays": 0,
-      "partialOrLocal": [
-        {
-          "date": null,
-          "name": "Governor-approved additional closure days around Christmas / New Year",
-          "kind": "optional",
-          "note": "Not statutory. Full-day state office closures approved by the Governor in addition to the legal holidays; they appeared on both the 2025 and 2026 lists but must be approved annually. HR Support: 'The Governor may approve extra days off, such as Christmas Eve.'"
-        }
-      ],
+      "partialOrLocal": [],
       "electionDay": null
     },
     "2027": {

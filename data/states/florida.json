@@ -8,7 +8,7 @@
     "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0110/Sections/0110.117.html",
     "title": "Florida Statutes s. 110.117 'Paid holidays' (2026 online edition); s. 683.01 'Legal holidays'",
     "year": 2026,
-    "checked": "2026-10-14"
+    "checked": "2026-12-10"
   },
   "confidence": "high",
   "verified": true,
@@ -19,7 +19,12 @@
       "sun": "mon"
     }
   },
-  "additionalSources": [],
+  "additionalSources": [
+    {
+      "title": "Governor of Florida: additional state office closures for the holiday season (November 16, 2026)",
+      "url": "https://www.flgov.com/eog/news/press/2026/governor-ron-desantis-announces-additional-state-office-closures-holiday-season"
+    }
+  ],
   "renamedFederalHolidays": [],
   "excludedConfederateHolidays": [
     {
@@ -37,7 +42,7 @@
   ],
   "years": {
     "2026": {
-      "paidHolidays": 9,
+      "paidHolidays": 13,
       "federal": [
         {
           "date": "2026-01-01",
@@ -130,6 +135,15 @@
       ],
       "stateHolidays": [
         {
+          "date": "2026-11-25",
+          "weekday": "Wednesday",
+          "name": "Day before Thanksgiving",
+          "rule": "other:closed by the Governor for single years",
+          "stateOfficesCloseOn": "2026-11-25",
+          "closureNote": null,
+          "note": "Additional state office closure announced by the Governor on Nov 16, 2026."
+        },
+        {
           "date": "2026-11-27",
           "weekday": "Friday",
           "name": "Friday after Thanksgiving",
@@ -137,6 +151,33 @@
           "stateOfficesCloseOn": "2026-11-27",
           "closureNote": null,
           "note": "Statutory paid holiday, F.S. 110.117(1)(h) (Nov 27, 2026; Nov 26, 2027)."
+        },
+        {
+          "date": "2026-12-23",
+          "weekday": "Wednesday",
+          "name": "Day before Christmas Eve",
+          "rule": "other:closed by the Governor for single years",
+          "stateOfficesCloseOn": "2026-12-23",
+          "closureNote": null,
+          "note": "Additional state office closure announced by the Governor on Nov 16, 2026."
+        },
+        {
+          "date": "2026-12-24",
+          "weekday": "Thursday",
+          "name": "Christmas Eve",
+          "rule": "other:closed by the Governor for single years",
+          "stateOfficesCloseOn": "2026-12-24",
+          "closureNote": null,
+          "note": "Additional state office closure announced by the Governor on Nov 16, 2026."
+        },
+        {
+          "date": "2026-12-31",
+          "weekday": "Thursday",
+          "name": "New Year's Eve",
+          "rule": "other:closed by the Governor for single years",
+          "stateOfficesCloseOn": "2026-12-31",
+          "closureNote": null,
+          "note": "Additional state office closure announced by the Governor on Nov 16, 2026."
         }
       ],
       "floatingDays": 1,
@@ -146,12 +187,6 @@
           "name": "Personal holiday",
           "kind": "floating",
           "note": "F.S. 110.117(3): each full-time employee gets one personal holiday per year (part-time prorated; State University System teaching/research faculty and some exempt A&P positions excluded)."
-        },
-        {
-          "date": null,
-          "name": "Governor-declared administrative-leave closures",
-          "kind": "optional",
-          "note": "Not statutory. DeSantis directed DMS to close executive-branch buildings on Dec 23, 24 and 31, 2024 and on Wed Dec 24, 2025 (also Wed before Thanksgiving 2024); similar in 2019 and 2020. Paid administrative leave, one-off. Nothing found for 2026/2027; do not count."
         },
         {
           "date": null,
@@ -277,7 +312,7 @@
           "date": null,
           "name": "Governor-declared administrative-leave closures",
           "kind": "optional",
-          "note": "Not statutory. DeSantis directed DMS to close executive-branch buildings on Dec 23, 24 and 31, 2024 and on Wed Dec 24, 2025 (also Wed before Thanksgiving 2024); similar in 2019 and 2020. Paid administrative leave, one-off. Nothing found for 2026/2027; do not count."
+          "note": "Not statutory. 2024: Dec 23, 24 and 31 (also Wed before Thanksgiving); 2025: Wed Dec 24; 2026: Nov 25, Dec 23, 24 and 31 (press release of Nov 16, 2026). Nothing announced for 2027."
         },
         {
           "date": null,
@@ -403,7 +438,7 @@
           "date": null,
           "name": "Governor-declared administrative-leave closures",
           "kind": "optional",
-          "note": "Not statutory. DeSantis directed DMS to close executive-branch buildings on Dec 23, 24 and 31, 2024 and on Wed Dec 24, 2025 (also Wed before Thanksgiving 2024); similar in 2019 and 2020. Paid administrative leave, one-off. Nothing found for 2026/2027; do not count."
+          "note": "Not statutory. 2024: Dec 23, 24 and 31 (also Wed before Thanksgiving); 2025: Wed Dec 24; 2026: Nov 25, Dec 23, 24 and 31 (press release of Nov 16, 2026). Nothing announced for 2027."
         },
         {
           "date": null,
